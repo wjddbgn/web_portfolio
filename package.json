@@ -1,0 +1,25 @@
+{
+  "name": "backend-portfolio",
+  "version": "1.0.0",
+  "description": "Clean Node.js portfolio site for a Java backend developer",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 4173",
+    "start": "vite --host 0.0.0.0 --port 4173",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173"
+  },
+  "keywords": [
+    "portfolio",
+    "nodejs",
+    "backend"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "vite": "^8.0.3"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.0.1"
+  }
+}
